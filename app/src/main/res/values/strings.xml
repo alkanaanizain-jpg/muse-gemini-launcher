@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Muse AI Launcher</string>
+    <string name="accessibility_service_label">Muse AI Agent Control</string>
+    <string name="accessibility_service_description">يسمح لوكيل الذكاء الاصطناعي بتنفيذ المهام على الشاشة، فتح الاختصارات الصوتية، والعودة التلقائية إلى واجهة اللانچر.</string>
+</resources>
